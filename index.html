@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attorney Jana Nováková</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23f5f0e8'/><rect x='2' y='2' width='96' height='96' fill='none' stroke='%23b8975a' stroke-width='4'/><text x='50' y='68' font-family='Georgia,serif' font-size='54' font-weight='700' fill='%231a1a1a' text-anchor='middle'>J<tspan fill='%23b8975a'>N</tspan></text></svg>" />
+
+  <!-- SEO -->
+  <meta name="description" content="Attorney Jana Nováková — criminal law, representation before all courts in the Czech Republic, Schengen zone, statute of limitations, rehabilitation. Prague." />
+  <meta property="og:title" content="Attorney Jana Nováková" />
+  <meta property="og:description" content="Expertise, trust and dedication. Criminal law, representation before all courts, Schengen zone and rehabilitation." />
+  <meta property="og:image" content="https://mihajlosavovic5-lab.github.io/law-firm-demo/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://mihajlosavovic5-lab.github.io/law-firm-demo/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="cs_CZ" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Attorney Jana Nováková" />
+  <meta name="twitter:description" content="Expertise, trust and dedication. Criminal law, representation before all courts in the Czech Republic." />
+  <meta name="twitter:image" content="https://mihajlosavovic5-lab.github.io/law-firm-demo/og-image.jpg" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Preload hero image -->
+  <link rel="preload" as="image" href="1.webp" />
+
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Attorney Jana Nováková",
+    "url": "https://mihajlosavovic5-lab.github.io/law-firm-demo/",
+    "logo": "https://mihajlosavovic5-lab.github.io/law-firm-demo/og-image.jpg",
+    "image": "https://mihajlosavovic5-lab.github.io/law-firm-demo/og-image.jpg",
+    "description": "Law firm specializing in criminal law, representation before all courts in the Czech Republic, Schengen zone, statute of limitations and rehabilitation.",
+    "telephone": "+420601000112",
+    "email": "kontakt@example.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Example Street 1",
+      "addressLocality": "Prague",
+      "addressRegion": "Prague",
+      "addressCountry": "RS"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Jana Nováková",
+      "jobTitle": "Attorney at Law",
+      "alumniOf": "Faculty of Law, Charles University"
+    },
+    "areaServed": "RS",
+    "serviceType": ["Criminal law", "Representation before courts", "Schengen zone", "Statute of limitations", "Rehabilitation"]
+  }
+  </script>
+</head>
+<body>
+
+
+<!-- PROGRESS BAR -->
+<div id="progress-bar"></div>
+
+<!-- BACK TO TOP -->
+<button id="backToTop" style="
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  font-size: 1rem;
+  z-index: 150;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  pointer-events: none;
+  background: transparent;
+  cursor: pointer;
+">↑</button>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-monogram">J<span>N</span></div>
+  <div class="loader-line"></div>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <div class="logo-monogram">JN</div>
+    <div class="logo-text">
+      <span class="lt-name">Jana Nováková</span>
+      <span class="lt-sub" data-cs="Advokátka" data-en="Attorney at Law">Attorney at Law</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#home"    data-cs="Úvod"  data-en="Home">Home</a></li>
+    <li><a href="#about"   data-cs="O mně"   data-en="About">About</a></li>
+    <li><a href="#oblasti" data-cs="Služby" data-en="Services">Services</a></li>
+    <li><a href="#cases"   data-cs="Případy" data-en="Cases">Cases</a></li>
+    <li><a href="#contact" data-cs="Kontakt"  data-en="Contact">Contact</a></li>
+  </ul>
+  <button class="lang-toggle" id="langBtn" title="Switch to Czech" aria-label="Switch to Czech">
+    <img id="langFlag" src="https://flagcdn.com/w40/gb.png" alt="English" />
+  </button>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" data-aria-en="Open menu" data-aria-cs="Otevřít menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-top">
+    <div class="mobile-nav-monogram">JN</div>
+    <div>
+      <div class="mobile-nav-name">Jana Nováková</div>
+      <div class="mobile-nav-sub" data-cs="Advokátka" data-en="Attorney at Law">Attorney at Law</div>
+    </div>
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu" data-aria-en="Close menu" data-aria-cs="Zavřít menu">✕</button>
+  </div>
+  <div class="mobile-nav-links">
+    <a href="#home"><span class="mn-num"></span><span data-cs="Úvod" data-en="Home">Home</span><span class="mn-arrow">→</span></a>
+    <a href="#about"><span class="mn-num"></span><span data-cs="O mně" data-en="About">About</span><span class="mn-arrow">→</span></a>
+    <a href="#oblasti"><span class="mn-num"></span><span data-cs="Služby" data-en="Services">Services</span><span class="mn-arrow">→</span></a>
+    <a href="#cases"><span class="mn-num"></span><span data-cs="Případy" data-en="Cases">Cases</span><span class="mn-arrow">→</span></a>
+    <a href="#contact"><span class="mn-num"></span><span data-cs="Kontakt" data-en="Contact">Contact</span><span class="mn-arrow">→</span></a>
+  </div>
+  <div class="mobile-nav-footer">
+    <div class="mobile-nav-footer-tagline" data-cs="Odbornost, důvěra a odhodlání." data-en="Expertise, trust and dedication.">Expertise, trust and dedication.</div>
+    <div class="mobile-nav-footer-line">
+      <div class="mobile-nav-footer-dot"></div>
+      <div class="mobile-nav-footer-loc" data-cs="Praha, Česko" data-en="Prague, Czechia">Prague, Czechia</div>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-text" style="position:relative;">
+    <p class="hero-eyebrow" style="font-family:'Montserrat',sans-serif; font-size:0.65rem; font-weight:400; letter-spacing:0.28em; text-transform:uppercase; color:var(--gold); margin-bottom:14px; margin-top:55px;">
+      <span data-cs="Advokátka · Praha, Česko" data-en="Attorney at Law · Prague, Czechia">Attorney at Law · Prague, Czechia</span>
+    </p>
+    <h1 style="font-family:'Playfair Display',serif; font-size:clamp(2.2rem,3.5vw,3.2rem); font-weight:700; line-height:1.1; color:var(--dark); margin-bottom:20px;">
+      Jana<br>Nováková
+    </h1>
+    <p class="hero-desc reveal" style="transition-delay:0.5s; margin-bottom: 0; min-height: 0; margin-top: 50px;" data-cs="Odbornost, důvěra a odhodlání. Poskytuji právní služby ve všech oblastech práva na území České republiky i mimo její hranice, v souladu se zákonem." data-en="Expertise, trust and dedication. Providing legal services across all areas of law in the Czech Republic and beyond, in accordance with the law.">Expertise, trust and dedication. Providing legal services across all areas of law in the Czech Republic and beyond, in accordance with the law.</p>
+    <div class="reveal hero-btns" style="transition-delay:0.65s; position:absolute; bottom:60px; left:80px; width:340px;">
+      <a href="#contact" class="btn-primary" style="width:162px; text-align:center; padding-left:0; padding-right:0;" data-cs="Kontaktujte mě" data-en="Get in touch">Get in touch</a>
+      <a href="#about"   class="btn-outline"  style="width:162px; text-align:center; padding-left:0; padding-right:0;" data-cs="O mně"          data-en="Learn more">Learn more</a>
+    </div>
+  </div>
+  <div class="hero-image-wrap">
+    <picture>
+      <source srcset="1.webp" type="image/webp" />
+      <img src="1.jpg" alt="Attorney Jana Nováková" data-alt-en="Attorney Jana Nováková" data-alt-cs="Advokátka Jana Nováková" id="heroImg" />
+    </picture>
+    <div class="hero-image-overlay"></div>
+    <div class="hero-badge" id="heroBadge" style="width:220px;">
+      <div class="num" style="font-size:1.1rem;line-height:1.3;" data-cs="Magistra práv" data-en="Master of Laws">Master of Laws</div>
+      <div class="lbl" data-cs="Právnická fakulta · Univerzita Karlova" data-en="Faculty of Law · Charles University">Faculty of Law · Charles University</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section-entrance">
+  <div class="about-sticky reveal from-left">
+    <img src="3.jpg" alt="Jana Nováková" class="about-img" loading="lazy" />
+  </div>
+  <div class="about-text">
+    <p class="section-label reveal" data-cs="O mně" data-en="About me">About me</p>
+    <h2 class="section-title reveal" data-cs="Jana Nováková" data-en="Jana Nováková">Jana Nováková</h2>
+    <div class="section-divider reveal"></div>
+    <p class="reveal" data-cs="Vystudovala Právnickou fakultu Univerzity Karlovy s průměrnou známkou 9,25, dokončila magisterské studium a zahájila doktorské studium trestního práva." data-en="She graduated from the Faculty of Law, Charles University with a GPA of 9.25, completed her master's studies, and enrolled in doctoral studies in criminal law.">She graduated from the Faculty of Law, Charles University with a GPA of 9.25, completed her master's studies, and enrolled in doctoral studies in criminal law.</p>
+    <p class="reveal" data-cs="Složila justiční i advokátní zkoušku a je členkou České advokátní komory. Poskytuje právní služby fyzickým i právnickým osobám před všemi soudy a orgány v České republice i v zahraničí." data-en="She passed both the judicial and bar exams and is a member of the Czech Bar Association. She provides legal services to individuals and legal entities before all courts and bodies in the Czech Republic and abroad.">She passed both the judicial and bar exams and is a member of the Czech Bar Association. She provides legal services to individuals and legal entities before all courts and bodies in the Czech Republic and abroad.</p>
+    <blockquote class="inline-quote reveal">
+      <span data-cs="Právo není jen zákon — je to ochrana, podpora a hlas těch, kteří hledají spravedlnost." data-en="Law is not just legislation — it is protection, support, and a voice for those who seek justice.">Law is not just legislation — it is protection, support, and a voice for those who seek justice.</span>
+      <cite>— Jana Nováková</cite>
+    </blockquote>
+
+    <div class="credential-grid stagger">
+      <div class="cred-item">
+        <div class="ci-lbl" data-cs="Vzdělání" data-en="Education">Education</div>
+        <div class="ci-val" data-cs="Právnická fakulta, Univerzita Karlova" data-en="Faculty of Law, Charles University">Faculty of Law, Charles University</div>
+      </div>
+      <div class="cred-item">
+        <div class="ci-lbl" data-cs="Průměrná známka" data-en="GPA">GPA</div>
+        <div class="ci-val" data-en="9.25 — Diploma &amp; Master" data-cs="9,25 — diplom a magisterské studium">9.25 — Diploma &amp; Master</div>
+      </div>
+      <div class="cred-item">
+        <div class="ci-lbl" data-cs="Členství" data-en="Membership">Membership</div>
+        <div class="ci-val" data-cs="Česká advokátní komora" data-en="Czech Bar Association">Czech Bar Association</div>
+      </div>
+      <div class="cred-item">
+        <div class="ci-lbl" data-cs="Zkoušky" data-en="Exams">Exams</div>
+        <div class="ci-val" data-cs="Justiční a advokátní zkouška" data-en="Judicial &amp; Bar Exam">Judicial &amp; Bar Exam</div>
+      </div>
+    </div><!-- end credential-grid -->
+    <div class="awards-block reveal" style="margin-top:44px;" id="awards-block">
+      <p class="section-label" style="margin-bottom:20px; white-space:nowrap;" data-cs="Ocenění a vyznamenání" data-en="Awards & Honours">Awards & Honours</p>
+      <div class="credential-grid stagger" style="grid-template-columns: 1fr 1fr;">
+        <div class="cred-item" data-tooltip="Faculty award for the best thesis in criminal law" data-tooltip-en="Faculty award for the best thesis in criminal law" data-tooltip-cs="Cena fakulty za nejlepší diplomovou práci z trestního práva">
+          <div class="ci-lbl" data-cs="Ocenění" data-en="Award">Award</div>
+          <div class="ci-val" data-cs="Cena za nejlepší diplomovou práci" data-en="Best Thesis Award">Best Thesis Award</div>
+        </div>
+        <div class="cred-item" data-tooltip="International moot court competition — students argue a simulated case before a panel of professors and judges" data-tooltip-en="International moot court competition — students argue a simulated case before a panel of professors and judges" data-tooltip-cs="Mezinárodní soutěž v simulaci soudního řízení — studenti vedou fiktivní spor před komisí profesorů a soudců">
+          <div class="ci-lbl" data-cs="Soutěž" data-en="Competition">Competition</div>
+          <div class="ci-val" data-cs="Finalistka — Moot Court" data-en="Finalist — Moot Court">Finalist — Moot Court</div>
+        </div>
+        <div class="cred-item" data-tooltip="Scholarship for students with outstanding results during their studies" data-tooltip-en="Scholarship for students with outstanding results during their studies" data-tooltip-cs="Stipendium pro studenty s vynikajícími studijními výsledky">
+          <div class="ci-lbl" data-cs="Stipendium" data-en="Scholarship">Scholarship</div>
+          <div class="ci-val" data-cs="Fakultní stipendium" data-en="Faculty Scholarship">Faculty Scholarship</div>
+        </div>
+        <div class="cred-item" data-tooltip="Official written commendation from the Faculty of Law for outstanding achievement" data-tooltip-en="Official written commendation from the Faculty of Law for outstanding achievement" data-tooltip-cs="Oficiální písemná pochvala Právnické fakulty za mimořádný úspěch">
+          <div class="ci-lbl" data-cs="Pochvala" data-en="Commendation">Commendation</div>
+          <div class="ci-val" data-cs="Právnická fakulta, Univerzita Karlova" data-en="Faculty of Law, Charles University">Faculty of Law, Charles University</div>
+        </div>
+        <div class="cred-item" data-tooltip="Master's studies completed with outstanding results" data-tooltip-en="Master's studies completed with outstanding results" data-tooltip-cs="Magisterské studium dokončené s vynikajícími výsledky">
+          <div class="ci-lbl" data-cs="Titul" data-en="Title">Title</div>
+          <div class="ci-val" data-cs="Magistra práv — průměrná známka 9,25" data-en="Master of Laws — GPA 9.25">Master of Laws — GPA 9.25</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- PRACTICE AREAS -->
+<section id="oblasti" class="section-entrance" style="background: #2e2b28; padding: 80px 80px;">
+  <div style="max-width: 1100px; margin: 0 auto;">
+    <div style="text-align:center; margin-bottom: 72px;">
+      <h2 class="section-title reveal" style="color:white;" data-cs="Právní služby" data-en="Legal Services">Legal Services</h2>
+      <div class="section-divider reveal" style="margin: 0 auto;"></div>
+    </div>
+
+    <!-- Main services -->
+    <div class="stagger" style="display:grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-bottom: 64px;">
+      <div style="background:#3a3632; padding:40px 36px; border-top: 2px solid var(--gold);">
+        <p style="font-family:'Playfair Display',serif; font-size:1.4rem; font-weight:600; color:white; margin-bottom:16px;" data-cs="Zastupování" data-en="Representation">Representation</p>
+        <p style="font-size:1.05rem; font-weight:400; line-height:1.9; color:rgba(255,255,255,0.82);" data-cs="Zastupování tuzemských i zahraničních právnických a fyzických osob před všemi soudy a správními orgány — v občanskoprávních sporech, před Ústavním soudem, v exekučním řízení a ve všech ostatních typech řízení." data-en="Representation of domestic and foreign legal entities and individuals before all courts and administrative bodies — in civil disputes, before the Constitutional Court, in enforcement proceedings and all other types of proceedings.">Representation of domestic and foreign legal entities and individuals before all courts and administrative bodies — in civil disputes, before the Constitutional Court, in enforcement proceedings and all other types of proceedings.</p>
+      </div>
+      <div style="background:#3a3632; padding:40px 36px; border-top: 2px solid var(--gold);">
+        <p style="font-family:'Playfair Display',serif; font-size:1.4rem; font-weight:600; color:white; margin-bottom:16px;" data-cs="Trestní právo" data-en="Criminal Law">Criminal Law</p>
+        <p style="font-size:1.05rem; font-weight:400; line-height:1.9; color:rgba(255,255,255,0.82);" data-cs="Obhajoba ve všech trestních řízeních před všemi soudy, před soudy pro přestupky a v řízeních o hospodářských deliktech, jakož i zastupování poškozených — včetně certifikace pro zastupování nezletilých." data-en="Defence in all criminal proceedings before all courts, misdemeanour courts and economic offence proceedings, as well as representation of victims — including certification for representing minors.">Defence in all criminal proceedings before all courts, misdemeanour courts and economic offence proceedings, as well as representation of victims — including certification for representing minors.</p>
+      </div>
+      <div style="background:#3a3632; padding:40px 36px; border-top: 2px solid var(--gold);">
+        <p style="font-family:'Playfair Display',serif; font-size:1.4rem; font-weight:600; color:white; margin-bottom:16px;" data-cs="Obchodní a smluvní právo" data-en="Corporate & Contract Law">Corporate & Contract Law</p>
+        <p style="font-size:1.05rem; font-weight:400; line-height:1.9; color:rgba(255,255,255,0.82);" data-cs="Registrace všech typů obchodních společností a institucí, sepisování všech druhů smluv a poskytování konzultačních služeb ve všech oblastech práva." data-en="Registration of all types of companies and institutions, drafting of all types of contracts and providing consultancy services across all areas of law.">Registration of all types of companies and institutions, drafting of all types of contracts and providing consultancy services across all areas of law.</p>
+      </div>
+    </div>
+
+    <!-- Specialized services -->
+    <div class="reveal" style="border-top: 1px solid rgba(184,151,90,0.2); padding-top: 56px;">
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 28px;">
+        <div class="reveal from-left" style="display:flex; gap:20px; align-items:flex-start;">
+          <div style="width:36px; height:36px; border:1px solid var(--gold); display:flex; align-items:center; justify-content:center; flex-shrink:0; color:var(--gold); font-size:0.9rem; margin-top:3px;">⚖</div>
+          <div>
+            <p style="font-family:'Montserrat',sans-serif; font-size:0.78rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px;" data-cs="Schengenský prostor" data-en="Schengen Zone">Schengen Zone</p>
+            <p style="font-size:1.05rem; font-weight:400; line-height:1.9; color:rgba(255,255,255,0.82);" data-cs="Zrušení a výmaz zákazu vstupu do schengenského prostoru — zastupování klientů v řízeních před příslušnými zahraničními orgány." data-en="Lifting and removal of entry bans to the Schengen Zone — representing clients in proceedings before the competent foreign authorities.">Lifting and removal of entry bans to the Schengen Zone — representing clients in proceedings before the competent foreign authorities.</p>
+          </div>
+        </div>
+        <div class="reveal from-right" style="display:flex; gap:20px; align-items:flex-start;">
+          <div style="width:36px; height:36px; border:1px solid var(--gold); display:flex; align-items:center; justify-content:center; flex-shrink:0; color:var(--gold); font-size:0.9rem; margin-top:3px;">⏳</div>
+          <div>
+            <p style="font-family:'Montserrat',sans-serif; font-size:0.78rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px;" data-cs="Promlčení" data-en="Statute of Limitations">Statute of Limitations</p>
+            <p style="font-size:1.05rem; font-weight:400; line-height:1.9; color:rgba(255,255,255,0.82);" data-cs="Promlčení jakožto institut trestního práva znamená zánik práva státu stíhat trestný čin nebo vykonat uložený trest po uplynutí zákonné lhůty — a je obecné, bez ohledu na druh trestného činu či pachatele." data-en="The statute of limitations in criminal law entails the loss of the state's right to prosecute or enforce a sentence after the statutory period has elapsed — and is general in nature, regardless of the type of offence or offender.">The statute of limitations in criminal law entails the loss of the state's right to prosecute or enforce a sentence after the statutory period has elapsed — and is general in nature, regardless of the type of offence or offender.</p>
+          </div>
+        </div>
+        <div class="reveal from-left" style="display:flex; gap:20px; align-items:flex-start;">
+          <div style="width:36px; height:36px; border:1px solid var(--gold); display:flex; align-items:center; justify-content:center; flex-shrink:0; color:var(--gold); font-size:0.9rem; margin-top:3px;">✦</div>
+          <div>
+            <p style="font-family:'Montserrat',sans-serif; font-size:0.78rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px;" data-cs="Rehabilitace" data-en="Rehabilitation">Rehabilitation</p>
+            <p style="font-size:1.05rem; font-weight:400; line-height:1.9; color:rgba(255,255,255,0.82);" data-cs="Rehabilitace znamená obnovení dřívějšího postavení odsouzené osoby a zahlazení její trestní minulosti — s cílem odstranit diskriminační účinky odsouzení a umožnit odsouzenému stát se plnohodnotným členem společnosti." data-en="Rehabilitation entails the reinstatement of a convicted person's former status and the erasure of their criminal past — with the aim of eliminating the discriminatory effects of a conviction and enabling the person to become a full member of society.">Rehabilitation entails the reinstatement of a convicted person's former status and the erasure of their criminal past — with the aim of eliminating the discriminatory effects of a conviction and enabling the person to become a full member of society.</p>
+          </div>
+        </div>
+        <div class="reveal from-right" style="display:flex; gap:20px; align-items:flex-start;">
+          <div style="width:36px; height:36px; border:1px solid var(--gold); display:flex; align-items:center; justify-content:center; flex-shrink:0; color:var(--gold); font-size:0.9rem; margin-top:3px;">◈</div>
+          <div>
+            <p style="font-family:'Montserrat',sans-serif; font-size:0.78rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px;" data-cs="Konzultační služby" data-en="Legal Consultancy">Legal Consultancy</p>
+            <p style="font-size:1.05rem; font-weight:400; line-height:1.9; color:rgba(255,255,255,0.82);" data-cs="Poskytování konzultačních služeb ve všech oblastech práva — pro fyzické i právnické osoby, tuzemské i zahraniční subjekty, se zaměřením na praktická a účinná právní řešení." data-en="Providing legal consultancy services across all areas of law — for individuals and legal entities, domestic and foreign clients, with a focus on practical and efficient legal solutions.">Providing legal consultancy services across all areas of law — for individuals and legal entities, domestic and foreign clients, with a focus on practical and efficient legal solutions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section id="cases" class="section-entrance">
+  <div class="cases-header">
+    <div class="cases-header-left reveal">
+      <p class="cases-eyebrow" data-cs="Trestní právo · Advokátka Nováková" data-en="Criminal Law · Attorney Nováková">Criminal Law · Attorney Nováková</p>
+      <h2 class="section-title" data-cs="Úspěšné případy" data-en="Notable Cases">Notable Cases</h2>
+    </div>
+    <div class="cases-header-right reveal" data-cs="Případy, v nichž advokátka Nováková zanechala výraznou stopu — rozhodným zastupováním a odbornou prací." data-en="Cases in which attorney Nováková made her mark — through decisive advocacy and expert work.">Cases in which attorney Nováková made her mark — through decisive advocacy and expert work.</div>
+  </div>
+
+  <!-- Case 1 -->
+  <div class="ce-film ce-film-01 reveal">
+    <div class="ce-bg"><img src="slucaj-1.jpg" alt="Real estate sale fraud" data-alt-en="Real estate sale fraud" data-alt-cs="Podvod při prodeji nemovitosti" loading="lazy" /></div>
+    <div class="ce-overlay"></div>
+
+    <div class="ce-content">
+      <p class="case-tag" data-cs="Trestní právo · Zástupkyně poškozených · 2021" data-en="Criminal Law · Victim's Counsel · 2021">Criminal Law · Victim's Counsel · 2021</p>
+      <h3 class="case-title" data-cs="Podvod při prodeji nemovitosti" data-en="Real Estate Sale Fraud">Real Estate Sale Fraud</h3>
+      <div class="case-divider"></div>
+      <p class="case-text" data-cs="Falešný makléř podvedl rodinu při koupi bytu o více než 80 000 eur. Advokátka Nováková jako zástupkyně poškozených úspěšně hájila jejich zájmy a zajistila vrácení prostředků." data-en="A fake broker defrauded a family of over €80,000 in an apartment purchase. Attorney Nováková represented the victims and secured full restitution.">A fake broker defrauded a family of over €80,000 in an apartment purchase. Attorney Nováková represented the victims and secured full restitution.</p>
+      <div class="case-result" data-cs="1,5 roku vězení · Nařízeno vrácení majetkového prospěchu" data-en="1.5 yrs imprisonment · Full restitution ordered">1.5 yrs imprisonment · Full restitution ordered</div>
+      <blockquote class="case-quote" data-cs="&bdquo;Poškození jsou s výsledkem spokojeni, zejména proto, že soud rozhodl i o nároku na náhradu škody.&ldquo;" data-en="&ldquo;The victims are satisfied with the outcome, especially since the court also ruled on the civil claim.&rdquo;">&ldquo;The victims are satisfied with the outcome, especially since the court also ruled on the civil claim.&rdquo;</blockquote>
+    </div>
+  </div>
+
+  <!-- Case 2 -->
+  <div class="ce-film ce-film-02 reveal">
+    <div class="ce-bg"><img src="slucaj-2.webp" alt="Abuse of official position" data-alt-en="Abuse of official position" data-alt-cs="Zneužití pravomoci úřední osoby" loading="lazy" /></div>
+    <div class="ce-overlay"></div>
+
+    <div class="ce-content">
+      <p class="case-tag" data-cs="Trestní právo · Obhajoba · 2022" data-en="Criminal Law · Defence · 2022">Criminal Law · Defence · 2022</p>
+      <h3 class="case-title" data-cs="Zneužití pravomoci úřední osoby" data-en="Abuse of Official Position">Abuse of Official Position</h3>
+      <div class="case-divider"></div>
+      <p class="case-text" data-cs="Obhajoba úřední osoby obžalované ze zneužití pravomoci. Advokátka Nováková důkladnou právní analýzou důkazů zpochybnila klíčová tvrzení obžaloby." data-en="Defence of a public official charged with abuse of office. Attorney Nováková challenged the key allegations of the indictment through detailed legal analysis of the evidence.">Defence of a public official charged with abuse of office. Attorney Nováková challenged the key allegations of the indictment through detailed legal analysis of the evidence.</p>
+      <div class="case-result" data-cs="Zprošťující rozsudek" data-en="Acquittal">Acquittal</div>
+      <blockquote class="case-quote" data-cs="&bdquo;Skutkové okolnosti byly důkladně prověřeny a obhajoba prokázala, že znaky trestného činu nebyly naplněny.&ldquo;" data-en="&ldquo;The facts were thoroughly verified and the defence proved that the elements of the offence were absent.&rdquo;">&ldquo;The facts were thoroughly verified and the defence proved that the elements of the offence were absent.&rdquo;</blockquote>
+    </div>
+  </div>
+
+  <!-- Case 3 -->
+  <div class="ce-film ce-film-03 reveal">
+    <div class="ce-bg"><img src="slucaj-3.webp" alt="Appeal verdict — economic offence" data-alt-en="Appeal verdict — economic offence" data-alt-cs="Odvolací rozsudek — hospodářský trestný čin" loading="lazy" /></div>
+    <div class="ce-overlay"></div>
+
+    <div class="ce-content">
+      <p class="case-tag" data-cs="Trestní právo · Zástupkyně poškozených · 2023" data-en="Criminal Law · Victim's Counsel · 2023">Criminal Law · Victim's Counsel · 2023</p>
+      <h3 class="case-title" data-cs="Hospodářský trestný čin — vrácení prostředků" data-en="Economic Offence — Recovery of Funds">Economic Offence — Recovery of Funds</h3>
+      <div class="case-divider"></div>
+      <p class="case-text" data-cs='Vrchní soud potvrdil rozsudek — dva roky vězení a vrácení 2,3 milionu korun. Advokátka <span style="color:var(--gold-light);font-style:italic;">Jana Nováková</span> jako zástupkyně poškozených zajistila svým klientům úplný výsledek.' data-en='The High Court confirmed the verdict — two years and restitution of 2.3 million Czech crowns. Attorney <span style="color:var(--gold-light);font-style:italic;">Jana Nováková</span>, representing the victims, secured a complete outcome for her clients.'>The High Court confirmed the verdict — two years and restitution of 2.3 million Czech crowns. Attorney <span style="color:var(--gold-light);font-style:italic;">Jana Nováková</span>, representing the victims, secured a complete outcome for her clients.</p>
+      <div class="case-result" data-cs="2 roky vězení · Peněžitý trest 150 000 Kč · Vrácení 2 350 000 Kč" data-en="2 yrs imprisonment · Fine CZK 150,000 · Restitution of CZK 2,350,000">2 yrs imprisonment · Fine CZK 150,000 · Restitution of CZK 2,350,000</div>
+      <blockquote class="case-quote" data-cs="&bdquo;Nejdůležitější je, aby poškození dostali zpět peníze, které jim byly odňaty. — Jana Nováková&ldquo;" data-en="&ldquo;Most importantly, the injured parties will get back the money that was taken from them. — Jana Nováková&rdquo;">&ldquo;Most importantly, the injured parties will get back the money that was taken from them. — Jana Nováková&rdquo;</blockquote>
+    </div>
+  </div>
+
+  <!-- Case 4 -->
+  <div class="ce-film ce-film-04 reveal">
+    <div class="ce-bg"><img src="slucaj-4.webp" alt="Statute of limitations in criminal prosecution" data-alt-en="Statute of limitations in criminal prosecution" data-alt-cs="Promlčení trestního stíhání" loading="lazy" /></div>
+    <div class="ce-overlay"></div>
+
+    <div class="ce-content">
+      <p class="case-tag" data-cs="Trestní právo · Obhajoba · 2024" data-en="Criminal Law · Defence · 2024">Criminal Law · Defence · 2024</p>
+      <h3 class="case-title" data-cs="Promlčení trestního stíhání" data-en="Statute of Limitations in Criminal Prosecution">Statute of Limitations in Criminal Prosecution</h3>
+      <div class="case-divider"></div>
+      <p class="case-text" data-cs="Obhajoba v případě, kdy advokátka Nováková prokázala uplynutí objektivní promlčecí lhůty — řízení bylo zastaveno a klient byl propuštěn." data-en="A defence case in which attorney Nováková proved that the absolute limitation period had expired — proceedings were discontinued and the client freed.">A defence case in which attorney Nováková proved that the absolute limitation period had expired — proceedings were discontinued and the client freed.</p>
+      <div class="case-result" data-cs="Řízení zastaveno z důvodu promlčení" data-en="Proceedings discontinued — statute of limitations">Proceedings discontinued — statute of limitations</div>
+      <blockquote class="case-quote" data-cs="&bdquo;Promlčení je obecný institut trestního práva — uplatní se bez ohledu na druh trestného činu.&ldquo;" data-en="&ldquo;The statute of limitations is a general institution of criminal law — it applies regardless of the type of offence.&rdquo;">&ldquo;The statute of limitations is a general institution of criminal law — it applies regardless of the type of offence.&rdquo;</blockquote>
+    </div>
+  </div>
+
+  <!-- Case 5 -->
+  <div class="ce-film ce-film-05 reveal">
+    <div class="ce-bg"><img src="slucaj-5.webp" alt="Serious traffic accident" data-alt-en="Serious traffic accident" data-alt-cs="Dopravní nehoda s vážnými následky" loading="lazy" /></div>
+    <div class="ce-overlay"></div>
+
+    <div class="ce-content">
+      <div class="ce-col-left">
+        <p class="case-tag" data-cs="Trestní právo · Obhajoba · 2025" data-en="Criminal Law · Defence · 2025">Criminal Law · Defence · 2025</p>
+        <h3 class="case-title" data-cs="Dopravní nehoda s vážnými následky — soudní řízení probíhá" data-en="Serious Traffic Accident — Trial Ongoing">Serious Traffic Accident — Trial Ongoing</h3>
+      </div>
+      <div>
+        <div class="case-divider"></div>
+        <p class="case-text" data-cs='Soudní řízení pro závažný trestný čin proti bezpečnosti silničního provozu. Advokátka <span style="color:var(--gold-light);font-style:italic;">Jana Nováková</span> vede obhajobu a při každém jednání aktivně vyslýchá znalce a svědky.' data-en='Trial for a serious offence against public traffic safety. Attorney <span style="color:var(--gold-light);font-style:italic;">Jana Nováková</span> leads the defence and actively examines experts and witnesses at every hearing.'>Trial for a serious offence against public traffic safety. Attorney <span style="color:var(--gold-light);font-style:italic;">Jana Nováková</span> leads the defence and actively examines experts and witnesses at every hearing.</p>
+        <div class="case-result" data-cs="Soudní řízení probíhá · Vrchní soud v Praze · 2025" data-en="Trial ongoing · High Court in Prague · 2025">Trial ongoing · High Court in Prague · 2025</div>
+        <blockquote class="case-quote" data-cs="&bdquo;Přesným výslechem svědků a znalců zajišťujeme, aby byla každá skutečnost důkladně ověřena před soudem.&ldquo;" data-en="&ldquo;Through precise examination of witnesses and experts, we ensure that every fact is thoroughly verified before the court.&rdquo;">&ldquo;Through precise examination of witnesses and experts, we ensure that every fact is thoroughly verified before the court.&rdquo;</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- STATEMENTS -->
+<section id="izjave" class="section-entrance" style="background: var(--cream); padding: 80px 0;">
+  <div style="max-width: 1100px; margin: 0 auto; padding: 0 100px;">
+    <div style="text-align:center; margin-bottom: 72px;">
+      <h2 class="section-title reveal" data-cs="Prohlášení pro média" data-en="Media Statements">Media Statements</h2>
+
+      <div class="section-divider reveal" style="margin: 0 auto;"></div>
+    </div>
+    <!-- Statement -->
+    <div style="display: flex; gap: 64px; align-items: center;">
+      <div class="reveal from-left" style="flex-shrink: 0; width: 380px; overflow: hidden; position: relative;">
+          <img src="izjava.jpeg" alt="Jana Nováková — media statement" data-alt-en="Jana Nováková — media statement" data-alt-cs="Jana Nováková — prohlášení pro média" style="width:100%; display:block; object-fit:cover; filter: contrast(1.06) saturate(1.04);" loading="lazy" />
+        <div style="position:absolute; inset:0; background: linear-gradient(to top, rgba(184,151,90,0.15) 0%, transparent 60%); pointer-events:none;"></div>
+      </div>
+      <div class="reveal from-right" style="flex: 1;">
+        <div style="border-left: 3px solid var(--gold); padding-left: 36px;">
+          <p style="font-family:'Playfair Display',serif; font-size:1.4rem; font-weight:400; font-style:italic; color:var(--dark); line-height:1.5; margin-bottom: 10px;" data-cs="&bdquo;Opatření na ochranu poškozených v trestním řízení&ldquo;" data-en="&ldquo;Protection measures for victims in criminal proceedings&rdquo;">&ldquo;Protection measures for victims in criminal proceedings&rdquo;</p>
+          <p style="font-family:'Montserrat',sans-serif; font-size:0.58rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--text-light); margin-bottom: 24px;" data-en="Legal portal · 12 March 2024" data-cs="Právní portál · 12. března 2024">Legal portal · 12 March 2024</p>
+          <p style="font-size:1.18rem; font-weight:400; line-height:2.05; color:var(--text); margin-bottom: 36px;" data-cs="Trestní řád stanoví zvláštní opatření na ochranu poškozených, v praxi se však uplatňují nedostatečně důsledně. Soudy by měly častěji využívat možnost zvláštního výslechu zranitelných svědků a příslušné předpisy by bylo třeba zpřesnit. Také justice má možnosti, jak řízení urychlit využitím stávajících nástrojů." data-en="The Criminal Procedure Code provides special protection measures for victims, but in practice they are applied inconsistently. Courts should make more frequent use of special examination of vulnerable witnesses, and the regulations should be clarified accordingly. The judiciary also has means to speed up proceedings by using existing instruments.">The Criminal Procedure Code provides special protection measures for victims, but in practice they are applied inconsistently. Courts should make more frequent use of special examination of vulnerable witnesses, and the regulations should be clarified accordingly. The judiciary also has means to speed up proceedings by using existing instruments.</p>
+          <p style="font-family:'Montserrat',sans-serif; font-size:0.65rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold);" data-en="— Jana Nováková, Attorney at Law" data-cs="— Jana Nováková, advokátka">— Jana Nováková, Attorney at Law</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- CONTACT -->
+<section id="contact" class="section-entrance" style="background: #2e2b28; padding: 60px 80px 40px;">
+  <div style="max-width: 960px; margin: 0 auto; text-align: center;">
+    <p class="section-label reveal" style="color:var(--gold);" data-cs="Kontakt" data-en="Contact">Contact</p>
+    <h2 class="section-title reveal" style="color:white;" data-cs="Kontaktujte nás" data-en="Get in touch">Get in touch</h2>
+    <div class="section-divider reveal" style="margin: 0 auto 64px;"></div>
+
+    <!-- Three contact items in a row -->
+    <div class="contact-row stagger">
+      <div class="contact-col">
+        <p class="ci-t" style="color:rgba(255,255,255,0.4);" data-cs="E-mail" data-en="Email">Email</p>
+        <div style="width:28px;height:1px;background:var(--gold);margin:12px auto;"></div>
+        <p style="font-family:'Cormorant Garamond',serif; font-size:1.1rem; color:white; line-height:1.5;">
+          <a href="https://mail.google.com/mail/?view=cm&to=kontakt@example.com" target="_blank" style="color:white;text-decoration:none;transition:color 0.3s;" onmouseover="this.style.color='var(--gold-light)'" onmouseout="this.style.color='white'">kontakt@example.com</a>
+          <button class="copy-btn copy-dark" onclick="copyText('kontakt@example.com', this)" aria-label="Copy email" data-aria-en="Copy email" data-aria-cs="Zkopírovat e-mail">⧉<span class="copy-tip" data-en="Copied!" data-cs="Zkopírováno!">Copied!</span></button>
+        </p>
+      </div>
+      <div class="contact-vline"></div>
+      <div class="contact-col">
+        <p class="ci-t" style="color:rgba(255,255,255,0.4);" data-cs="Telefon" data-en="Phone">Phone</p>
+        <div style="width:28px;height:1px;background:var(--gold);margin:12px auto;"></div>
+        <p style="font-family:'Cormorant Garamond',serif; font-size:1.1rem; color:white;">
+          <a href="tel:+420601000112" style="color:white;text-decoration:none;transition:color 0.3s;" onmouseover="this.style.color='var(--gold-light)'" onmouseout="this.style.color='white'">+420 601 000 112</a>
+          <button class="copy-btn copy-dark" onclick="copyText('+420601000112', this)" aria-label="Copy phone number" data-aria-en="Copy phone number" data-aria-cs="Zkopírovat telefon">⧉<span class="copy-tip" data-en="Copied!" data-cs="Zkopírováno!">Copied!</span></button>
+        </p>
+      </div>
+      <div class="contact-vline"></div>
+      <div class="contact-col">
+        <p class="ci-t" style="color:rgba(255,255,255,0.4);" data-cs="Adresa" data-en="Address">Address</p>
+        <div style="width:28px;height:1px;background:var(--gold);margin:12px auto;"></div>
+        <p style="font-family:'Cormorant Garamond',serif; font-size:1.1rem; color:white; line-height:1.5;"><a href="https://maps.google.com/?q=Prague" target="_blank" data-cs="Ukázková 1&lt;br&gt;Praha" data-en="Example Street 1&lt;br&gt;Prague" style="color:white;text-decoration:none;transition:color 0.3s;" onmouseover="this.style.color='var(--gold-light)'" onmouseout="this.style.color='white'">Example Street 1<br>Prague</a></p>
+      </div>
+    </div>
+
+    <!-- Social media -->
+    <div class="reveal" style="margin-top:64px; padding-top:48px; border-top:1px solid rgba(184,151,90,0.2);">
+      <p class="section-label" style="color:var(--gold); margin-bottom:28px;" data-cs="Sociální sítě" data-en="Social Media">Social Media</p>
+      <div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap;">
+        <a href="#" target="_blank" class="social-link-dark">Instagram</a>
+        <a href="#" target="_blank" class="social-link-dark">Facebook</a>
+        <a href="#" target="_blank" class="social-link-dark">LinkedIn</a>
+      </div>
+    </div>
+
+    <p style="margin-top:36px; font-family:'Montserrat',sans-serif; font-size:0.58rem; letter-spacing:0.1em; color:rgba(255,255,255,0.25); text-align:center;" data-cs="Všechny informace, které nám zašlete, jsou považovány za důvěrné a používají se výhradně za účelem navázání právního vztahu." data-en="All information you send us is treated as confidential and used solely for the purpose of establishing a legal relationship.">All information you send us is treated as confidential and used solely for the purpose of establishing a legal relationship.</p>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div style="height:1px; background:linear-gradient(to right, transparent, var(--gold), transparent);"></div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">J<span>N</span></div>
+  <p data-cs="© 2026 Advokátka <span>Jana Nováková</span>. Všechna práva vyhrazena." data-en="© 2026 Attorney at Law <span>Jana Nováková</span>. All rights reserved.">© 2026 Attorney at Law <span>Jana Nováková</span>. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
